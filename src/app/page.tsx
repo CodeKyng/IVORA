@@ -12,10 +12,10 @@ const CinematicLanding = dynamic(
           minHeight: "100svh",
           display: "grid",
           placeItems: "center",
-          background: "#f7f6f3",
-          color: "#0b0b0c",
+          background: "#07070a",
+          color: "#9b9ba8",
           fontFamily: "system-ui, sans-serif",
-          letterSpacing: "0.06em",
+          letterSpacing: "0.08em",
           fontSize: "0.85rem",
         }}
       >
